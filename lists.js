@@ -7,7 +7,6 @@ async function init() {
     // await client.lpush('messages', 4);
     const result = await client.rpop('messages');
     console.log(result);
-
     
 }
 

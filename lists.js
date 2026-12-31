@@ -5,6 +5,7 @@ async function init() {
     // await client.lpush('messages', 2);
     // await client.lpush('messages', 3);
     // await client.lpush('messages', 4);
+    // Remove and return the oldest message from the list.
     const result = await client.rpop('messages');
     console.log(result);
     

@@ -8,6 +8,7 @@ async function init() {
     // Pair RPOP with LPUSH to process messages in FIFO order.
     const result = await client.rpop('messages');
     // RPOP returns null when the list is empty.
+    // Inspect the popped value before processing the next message.
     console.log(result);
     
 }
